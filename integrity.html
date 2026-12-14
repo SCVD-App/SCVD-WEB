@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The SCVD Integrity Promise — no card traps, no tracking, no auto-renewal</title>
+<meta name="description" content="Six plain-English promises from SCVD, an independent app builder on the Sunshine Coast: nothing auto-renews, one price for everyone, no ads, no tracking, no app store cut, no lock-in.">
+<link rel="canonical" href="https://scvd.app/integrity">
+<meta name="theme-color" content="#0d0d0d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SCVD">
+<meta property="og:title" content="The SCVD Integrity Promise">
+<meta property="og:description" content="No card traps. No tracking. Nothing auto-renews. Six promises you can hold us to.">
+<meta property="og:url" content="https://scvd.app/integrity">
+<meta property="og:image" content="https://scvd.app/images/hero-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Josefin+Sans:wght@400;500;600&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { overflow-x: hidden; }
+  body { background: #0d0d0d; color: #f5f3ee; font-family: 'Josefin Sans', sans-serif; }
+  a { color: #2E6DA4; }
+
+  .top { padding: 56px 24px 40px; text-align: center; position: relative; overflow: hidden; }
+  .top::before { content: ""; position: absolute; top: 50%; left: 50%; width: 520px; height: 520px; transform: translate(-50%, -50%); background: radial-gradient(circle, rgba(201,168,76,0.16) 0%, rgba(201,168,76,0.05) 45%, rgba(13,13,13,0) 70%); pointer-events: none; }
+  .top a.home { position: relative; display: inline-block; }
+  .top img { position: relative; width: 150px; height: auto; }
+  .eyebrow { position: relative; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: #C9A84C; margin-top: 32px; }
+  h1 { position: relative; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(36px, 7vw, 64px); line-height: 1.1; max-width: 16ch; margin: 14px auto 0; }
+  .lede { position: relative; max-width: 54ch; margin: 24px auto 0; font-size: 18px; line-height: 1.6; color: rgba(245,243,238,0.85); }
+
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 96px; }
+  .section { margin-top: 112px; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 34px; margin-bottom: 48px; }
+
+  .board { border: 0.5px solid rgba(245,243,238,0.12); }
+  .row { display: grid; grid-template-columns: 64px 1fr; gap: 24px; padding: 28px 28px; border-bottom: 0.5px solid rgba(245,243,238,0.12); }
+  .row:last-child { border-bottom: 0; }
+  .num { font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #C9A84C; line-height: 1; }
+  .row h2 { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 26px; margin-bottom: 8px; }
+  .row p { font-size: 15px; line-height: 1.65; color: rgba(245,243,238,0.7); max-width: 60ch; }
+
+  .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .vs > div { border: 0.5px solid rgba(245,243,238,0.12); padding: 28px; }
+  .vs .us { border-color: rgba(201,168,76,0.5); background: linear-gradient(180deg, rgba(201,168,76,0.06), rgba(201,168,76,0) 60%); }
+  .tag { display: inline-block; font-size: 11px; letter-spacing: 0.08em; padding: 4px 10px; margin-bottom: 16px; border: 1px solid rgba(245,243,238,0.35); color: rgba(245,243,238,0.65); }
+  .us .tag { background: #C9A84C; border-color: #C9A84C; color: #0d0d0d; }
+  .vs ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .vs li { font-size: 15px; line-height: 1.55; color: rgba(245,243,238,0.75); padding-left: 18px; position: relative; }
+  .vs li::before { content: "—"; position: absolute; left: 0; color: rgba(245,243,238,0.35); }
+  .us li::before { content: "✓"; color: #C9A84C; }
+
+  .hold { text-align: center; }
+  .hold p { font-size: 17px; line-height: 1.65; color: rgba(245,243,238,0.85); max-width: 56ch; margin: 0 auto 28px; }
+  .btn { display: inline-block; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; padding: 14px 28px; background: #C9A84C; color: #0d0d0d; font-weight: 600; }
+  .btn.alt { background: transparent; color: #f5f3ee; border: 1px solid rgba(245,243,238,0.35); margin-left: 12px; }
+
+  .footer { margin-top: 112px; padding: 32px 0 64px; border-top: 0.5px solid rgba(245,243,238,0.12); font-size: 12px; color: rgba(245,243,238,0.35); }
+  .footer a { color: rgba(245,243,238,0.35); }
+
+  @media (max-width: 720px) {
+    .wrap { padding: 0 24px; }
+    .section { margin-top: 72px; }
+    .row { grid-template-columns: 1fr; gap: 8px; padding: 24px 20px; }
+    .vs { grid-template-columns: 1fr; gap: 20px; }
+    .btn.alt { margin: 12px 0 0; }
+    .lede { font-size: 16px; }
+  }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"The SCVD Integrity Promise","url":"https://scvd.app/integrity","isPartOf":{"@type":"WebSite","name":"SCVD","url":"https://scvd.app/"}}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <a class="home" href="/"><img src="images/logo.png" alt="SCVD"></a>
+  <div class="eyebrow">The SCVD Integrity Promise</div>
+  <h1>Built to be fair, not to trap you.</h1>
+  <p class="lede">Most apps make their money from the fine print: the free trial that quietly turns into a subscription, the card you forgot was on file, the data you can't take with you. SCVD apps are built the other way around.</p>
+</header>
+
+<main class="wrap">
+
+  <section class="section">
+    <div class="board">
+      <div class="row">
+        <div class="num">1</div>
+        <div><h2>Nothing renews itself.</h2><p>When you buy a pass, it's a one-time purchase that you chose. It runs out, or it's yours for life. We never roll you into another charge, and there's no "cancel before the trial ends" to remember.</p></div>
+      </div>
+      <div class="row">
+        <div class="num">2</div>
+        <div><h2>One price, same for everyone.</h2><p>Every SCVD app is priced in US dollars, and everyone pays the same. No surge pricing, no "special offer for you" that's different from the person next to you.</p></div>
+      </div>
+      <div class="row">
+        <div class="num">3</div>
+        <div><h2>No ads, no tracking, no data harvesting.</h2><p>What you do in these apps stays yours. We don't sell it, and we don't build a profile of you to flog to someone else.</p></div>
+      </div>
+      <div class="row">
+        <div class="num">4</div>
+        <div><h2>No app store in the middle.</h2><p>SCVD apps run on the open web and install straight from your browser to your home screen. No gatekeeper taking a cut, no account with a third-party store, no being pulled from the shelf overnight.</p></div>
+      </div>
+      <div class="row">
+        <div class="num">5</div>
+        <div><h2>Your card details never touch us.</h2><p>Payments go through Stripe. We never see or store your card number. Your Pro access is a signed unlock token, not a billing profile we can quietly keep charging.</p></div>
+      </div>
+      <div class="row">
+        <div class="num">6</div>
+        <div><h2>No lock-in.</h2><p>Your data isn't hostage. If you walk away, you walk away, and nothing is held back to make you stay.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="eyebrow" style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#C9A84C;margin-bottom:8px;">The difference</div>
+    <div class="section-title">The usual way vs. the SCVD way.</div>
+    <div class="vs">
+      <div>
+        <span class="tag">THE USUAL WAY</span>
+        <ul>
+          <li>Free trial that converts to a recurring charge</li>
+          <li>Card on file by default, cancellation buried in menus</li>
+          <li>Ads and trackers funding the "free" tier</li>
+          <li>A cut of every sale to the platform</li>
+          <li>Your data sits in someone else's walled garden</li>
+        </ul>
+      </div>
+      <div class="us">
+        <span class="tag">THE SCVD WAY</span>
+        <ul>
+          <li>Opt-in, one-time passes. Nothing auto-renews</li>
+          <li>Pay only when you choose to, through Stripe</li>
+          <li>No ads, no tracking</li>
+          <li>Open web, with no store in the middle</li>
+          <li>Your data stays yours</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hold">
+    <div class="eyebrow" style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#C9A84C;margin-bottom:8px;">Hold us to it</div>
+    <div class="section-title" style="margin-bottom:24px;">One bloke. Nowhere to hide.</div>
+    <p>SCVD is built solo on the Sunshine Coast hinterland, between night shifts. If you ever think we've fallen short of anything on this page, tell us and we'll make it right.</p>
+    <a class="btn" href="/">See the apps</a><a class="btn alt" href="mailto:support@scvd.app">support@scvd.app</a>
+  </section>
+
+  <div class="footer">
+    SCVD &mdash; No bullshit. Just apps. &middot; <a href="/">Home</a> &middot; <a href="https://github.com/SCVD-App">GitHub</a>
+  </div>
+</main>
+
+</body>
+</html>

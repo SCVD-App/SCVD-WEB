@@ -4,7 +4,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SCVD — Apps built solo, on the night shift</title>
-<meta name="description" content="SCVD builds independent apps with no ads, no auto-renewal and no platform tax.">
+<meta name="description" content="Independent web apps built solo on the Sunshine Coast. No ads, no tracking, nothing that auto-renews, no app store cut. Read the SCVD Integrity Promise.">
+<link rel="canonical" href="https://scvd.app/">
+<meta name="theme-color" content="#0d0d0d">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SCVD">
+<meta property="og:title" content="SCVD — Apps built solo, on the night shift">
+<meta property="og:description" content="No ads. No tracking. Nothing auto-renews. Independent apps with an integrity promise you can actually hold us to.">
+<meta property="og:url" content="https://scvd.app/">
+<meta property="og:image" content="https://scvd.app/images/hero-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SCVD — Apps built solo, on the night shift">
+<meta name="twitter:description" content="No ads. No tracking. Nothing auto-renews. Read the SCVD Integrity Promise.">
+<meta name="twitter:image" content="https://scvd.app/images/hero-banner.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"SCVD","url":"https://scvd.app/","logo":"https://scvd.app/images/logo.png","description":"Independent web apps built solo on the Sunshine Coast hinterland, Queensland.","sameAs":["https://github.com/SCVD-App"]}
+</script>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Josefin+Sans:wght@400;500;600&display=swap');
 
@@ -42,6 +57,9 @@
   .logo-banner img { position: relative; width: 260px; height: auto; display: inline-block; }
   .hero-tagline { position: relative; font-size: 18px; letter-spacing: 0.02em; color: rgba(245,243,238,0.9); margin-top: 20px; }
   .hero-sub { position: relative; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #C9A84C; margin-top: 8px; }
+
+  .promise-strip { display: block; text-align: center; padding: 14px 24px; background: #0d0d0d; border-top: 0.5px solid rgba(201,168,76,0.35); border-bottom: 0.5px solid rgba(201,168,76,0.35); color: #C9A84C; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; text-decoration: none; }
+  .promise-strip:hover { background: rgba(201,168,76,0.08); }
 
   .hero-banner {
     position: relative;
@@ -116,6 +134,21 @@
   .philosophy-text-block { display: flex; flex-direction: column; gap: 36px; }
   .phil-item-copy { font-size: 17px; line-height: 1.6; color: rgba(245,243,238,0.85); }
 
+  /* ===== TEAM ===== */
+  .team { max-width: 1000px; margin: 160px auto 0; padding: 0 96px; }
+  .team-grid { display: grid; grid-template-columns: 5fr 6fr; gap: 64px; align-items: center; }
+  .team-photo { border: 0.5px solid rgba(245,243,238,0.12); }
+  .team-photo img { width: 100%; display: block; }
+  .team-people { display: flex; flex-direction: column; gap: 40px; }
+  .team-role { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: #C9A84C; margin-bottom: 6px; }
+  .team-name { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px; color: #f5f3ee; margin-bottom: 8px; }
+  .team-copy { font-size: 15px; line-height: 1.65; color: rgba(245,243,238,0.7); max-width: 46ch; }
+
+  @media (max-width: 720px) {
+    .team { padding: 0 24px; margin-top: 96px; }
+    .team-grid { grid-template-columns: 1fr; gap: 32px; }
+  }
+
   .footer { max-width: 1000px; margin: 160px auto 0; padding: 0 96px 96px; border-top: 0.5px solid rgba(245,243,238,0.12); padding-top: 32px; font-size: 12px; color: rgba(245,243,238,0.35); }
 
   @media (max-width: 720px) {
@@ -144,6 +177,7 @@
   <div class="hero-tagline">No bullshit. Just apps.</div>
   <div class="hero-sub">Sunshine Coast hinterland &middot; solo build</div>
 </div>
+<a class="promise-strip" href="/integrity">No ads &middot; No tracking &middot; Nothing auto-renews &mdash; read the Integrity Promise &rarr;</a>
 <div class="hero-banner">
   <img src="images/hero-banner.jpg" alt="1993 Mustang 3200 Widebody">
 </div>
@@ -329,14 +363,36 @@
         <div class="phil-item-copy">Open web, not a walled garden. Install straight from the browser &mdash; and it sits on your home screen like it belongs there.</div>
       </div>
       <div>
-        <div class="phil-item-copy">No lock-in. Your subscription doesn't auto-renew, your data isn't hostage.</div>
+        <div class="phil-item-copy">No lock-in. Nothing auto-renews &mdash; passes simply expire &mdash; and your data isn't hostage. <a href="/integrity" style="color:#2E6DA4;">Read the full promise &rarr;</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="team">
+  <div class="eyebrow">Meet the team</div>
+  <div class="section-title">Two of us. One of us is the brains.</div>
+  <div class="team-grid">
+    <div class="team-photo">
+      <img src="images/team.jpg" alt="Scott and Stella the puppy, both giving the camera a look, at sunset in the backyard" loading="lazy">
+    </div>
+    <div class="team-people">
+      <div>
+        <div class="team-role">Founder &amp; builder</div>
+        <div class="team-name">Scott</div>
+        <div class="team-copy">Spent years getting stung by free trials, buried cancel buttons and charges he never saw coming, then got fed up and built the opposite. Every app is written solo, between night shifts.</div>
+      </div>
+      <div>
+        <div class="team-role">Head of Security &middot; self-appointed</div>
+        <div class="team-name">Stella</div>
+        <div class="team-copy">Patrols the perimeter, interrogates every visitor and has a strict zero-tolerance policy on dark patterns. Works for treats. Has never once auto-renewed anything.</div>
       </div>
     </div>
   </div>
 </div>
 
 <div class="footer">
-  SCVD &mdash; built solo on the Sunshine Coast hinterland, between night shifts. &middot; <a href="https://github.com/SCVD-App" style="color: rgba(245,243,238,0.35);">GitHub</a> &middot; <a href="mailto:support@scvd.app" style="color: rgba(245,243,238,0.35);">support@scvd.app</a>
+  SCVD &mdash; built solo on the Sunshine Coast hinterland, between night shifts. &middot; <a href="/integrity" style="color: rgba(245,243,238,0.35);">Integrity Promise</a> &middot; <a href="https://github.com/SCVD-App" style="color: rgba(245,243,238,0.35);">GitHub</a> &middot; <a href="mailto:support@scvd.app" style="color: rgba(245,243,238,0.35);">support@scvd.app</a>
 </div>
 
 </body>
